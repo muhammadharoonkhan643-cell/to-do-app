@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <main class="login-shell">
+    <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title">Welcome Back</h1>
+      <p class="subtitle">Sign in to continue to your workspace</p>
+
+      <form class="login-form" id="login-form">
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input type="password" name="password" placeholder="••••••••" minlength="8" required />
+        </label>
+
+        <button type="submit" class="login-btn">
+          <span class="btn-text">Log In</span>
+        </button>
+      </form>
+
+      <p class="helper-text">No account? <a href="#">Create one</a></p>
+      <p class="status" id="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
